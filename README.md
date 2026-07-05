@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Piyush 👋
 
-<!--
-**PiyushKumar888/PiyushKumar888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at IIIT Sonepat with an interest in full-stack web development and AI-powered applications.
 
-Here are some ideas to get you started:
+Currently, I'm building production-ready web applications using the MERN Stack, Next.js, and GenAI while strengthening my understanding of software engineering fundamentals, backend development, and data structures & algorithms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- Java
+- JavaScript
+- React
+- Next.js
+- Node.js
+- Express.js
+- MongoDB
+- Tailwind CSS
+- Git & GitHub
+
+## Currently Working On
+
+- Production-ready MERN E-Commerce Platform
+- Exploring GenAI integration in web applications
+- Improving Data Structures & Algorithms
+
+## Contact
+
+📧 Email: piyush.developer567@gmail.com
